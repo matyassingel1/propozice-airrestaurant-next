@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[52831,["/propozice-airrestaurant-next/_next/static/chunks/0lgomlhmw0pha.js","/propozice-airrestaurant-next/_next/static/chunks/0k~pug4ieuicp.js"],"default"]
+3:I[77897,["/propozice-airrestaurant-next/_next/static/chunks/0lgomlhmw0pha.js","/propozice-airrestaurant-next/_next/static/chunks/0k~pug4ieuicp.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"VoDL4TaH7fjdoPpUYVy0t"}

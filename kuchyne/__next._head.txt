@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[78479,["/propozice-airrestaurant-next/_next/static/chunks/0lgomlhmw0pha.js","/propozice-airrestaurant-next/_next/static/chunks/0k~pug4ieuicp.js"],"ViewportBoundary"]
+3:I[78479,["/propozice-airrestaurant-next/_next/static/chunks/0lgomlhmw0pha.js","/propozice-airrestaurant-next/_next/static/chunks/0k~pug4ieuicp.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AIR Restaurant — restaurace v letadle TU-104 | Petrovice u Ústí nad Labem"}],["$","meta","1",{"name":"description","content":"Jedinečná restaurace uvnitř pravého letounu Tupolev TU-104. Tradiční česká kuchyně, obsluha v uniformách letušek a stevardů, parkování zdarma. Petrovice u Ústí nad Labem, od roku 1995."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"VoDL4TaH7fjdoPpUYVy0t"}
